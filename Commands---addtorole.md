@@ -40,6 +40,7 @@ target	A group name or UUID.	The group to act upon. If this parameter is omitted
 ***
 ## Last Changes
 
-| Version | Change
-| --- | --- |
-| Release 9.78 | added optional parameter target |
+| Version | Date | Change
+| --- | --- | --- |
+| Release 9.78 | 21 May 2016 | added optional parameter target |
+| Release 7.34 | 21 December 2014 | added group Corrade permission |
