@@ -8,8 +8,9 @@ Last Changes	Release 9.78 - added optional parameter target.
 The addtorole command adds a member to a specified role (by name or UUID).
 
 Command	Required Parameters	Required Corrade Permissions	Required Group Abilities	Example
-addtorole	group, password, role, firstname, lastname (or agent by UUID)	group	* Roles→Assign Members to Any Role	
-llInstantMessage(CORRADE,
+addtorole	group, password, role, firstname, lastname (or agent by UUID)	group	* Roles→Assign Members to Any Role
+	
+`llInstantMessage(CORRADE,
     wasKeyValueEncode(
         [
             "command", "addtorole",
@@ -21,6 +22,7 @@ llInstantMessage(CORRADE,
             "lastname", "Resident"
         ]
     )
-);
+);`
+
 Optional Parameter	Possible Value	Description
 target	A group name or UUID.	The group to act upon. If this parameter is omitted, then the command acts upon the configured group passed to the group parameter.
